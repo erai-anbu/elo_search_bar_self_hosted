@@ -1,0 +1,21 @@
+# Dependencies
+/node_modules
+/client/node_modules
+
+# Build artifacts
+/client/build
+
+# Logs
+log.txt
+
+# Environment variables
+.env
+client/.env
+
+# IDE and OS files
+.idea
+.vscode
+*.swo
+*.swp
+*~
+.DS_Store
